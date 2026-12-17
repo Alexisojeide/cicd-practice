@@ -14,5 +14,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
+      - name: Check Linux version
+        run: uname -a
       - name: Print a message
         run: echo "My first GitHub Actions workflow!"
