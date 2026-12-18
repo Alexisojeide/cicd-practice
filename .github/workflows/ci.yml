@@ -46,3 +46,10 @@ jobs:
             echo "GitHub Secret is missing!"
             exit 1
           fi
+
+      - name: Display GitHub context
+        run: |
+          echo "Repository: ${{ github.repository }}"
+          echo "Triggered by: ${{ github.actor }}"
+          echo "Branch: ${{ github.ref }}"
+          echo "Event: ${{ github.event_name }}"
